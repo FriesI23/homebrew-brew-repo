@@ -1,6 +1,6 @@
 cask "table-habit@beta" do
-  version "1.27.26+215"
-  sha256 "b0e0ab38ccdff294dcda5554528e79d00bd534b3c4fc06973af62a1dac3e3895"
+  version "1.27.28+217"
+  sha256 "a32c82b14741b3d58bff0aca6388150062fb65f061c34da8bdc5cb46cd5cfdf2"
 
   url "https://github.com/FriesI23/mhabit/releases/download/pre-v#{version}/mhabit.dmg"
   name "Table Habit"
