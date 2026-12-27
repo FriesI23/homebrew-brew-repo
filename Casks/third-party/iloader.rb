@@ -1,6 +1,6 @@
 cask "iloader" do
-  version "2.4.7"
-  sha256 "5865e5eaacdc30962d21d95a9775bbf0fcc41261d133f7c6eaa6d25d18011ad4"
+  version "2.4.8"
+  sha256 "c01ab13a86bbbb81541a955eb25b685260d8ef08091420957129f77982a4b3da"
 
   url "https://github.com/nab138/iloader/releases/download/v#{version}/iloader-darwin-universal.dmg"
   name "iloader"
